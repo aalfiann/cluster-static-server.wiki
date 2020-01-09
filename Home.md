@@ -1,5 +1,3 @@
-> **Sorry, this documentation is still on progress to write.**
----
 Welcome to the `cluster-static-server` wiki!
 
 ## Table Of Contents
@@ -31,6 +29,18 @@ Welcome to the `cluster-static-server` wiki!
 
 - **NODE**  
   Node server is for storage file and serving the static file for public.
+
+- **Static File**  
+  Your public file is located at
+  ```
+  Node 1
+  http://localhost:3000/ns1/2020/01/09/lgsfdkjhasdufgsdf.png
+  
+  Node 2
+  http://localhost:3000/ns2/2020/01/09/jhkuwuerkfndskhsk.png
+  ```
+  Actualy your nodes is serving your file to public but the url file is proxied by master server.  
+  See at `/ns1/` and `/ns2/` above.
 
 > [Back to top](#table-of-contents)
 
