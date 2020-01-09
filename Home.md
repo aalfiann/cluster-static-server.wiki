@@ -26,10 +26,10 @@ Welcome to the `cluster-static-server` wiki!
 > [Back to top](#table-of-contents)
 
 ## How This Work
-- MASTER
+- **MASTER**  
   Master server is for proxy to all nodes and management file through API.
 
-- NODE
+- **NODE**  
   Node server is for storage file and serving the static file for public.
 
 > [Back to top](#table-of-contents)
