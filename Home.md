@@ -4,6 +4,8 @@ Welcome to the `cluster-static-server` wiki!
 
 ## Table Of Contents
 - [Get Started](#get-started)
+- [Setup 1 Master + 2 Node Server](#)
+- [Setup 2 Master + 4 Node Server](#)
 - [Limitation](#limitation)
 
 ## Get Started
