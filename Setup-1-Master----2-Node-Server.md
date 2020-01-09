@@ -38,8 +38,8 @@ origin: 'http://static.yourdomain.com',
 Then add your node server
 ```javascript
 nodeServer: [
-  { upstream:'http://10.0.0.11:3001', prefix:'/ns1', http2: false },
-  { upstream:'http://10.0.0.12:3002', prefix:'/ns2', http2: false }
+  { upstream:'http://10.0.0.12:3001', prefix:'/ns1', http2: false },
+  { upstream:'http://10.0.0.13:3002', prefix:'/ns2', http2: false }
 ],
 ```
 Saved it
