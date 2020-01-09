@@ -4,6 +4,7 @@ Welcome to the `cluster-static-server` wiki!
 
 ## Table Of Contents
 - [Get Started](#get-started)
+- [How This Work](#how-this-work)
 - [Example Case](#example-case)
 - [Example API](#example-api)
 - [Limitation](#limitation)
@@ -21,6 +22,15 @@ Welcome to the `cluster-static-server` wiki!
 
 **Note :**
 - You are able to start master and node server in same machine server with different port. But, actualy Master and Node server should be on different machine server so you will get the best performance.
+
+> [Back to top](#table-of-contents)
+
+## How This Work
+- MASTER
+  Master server is for proxy to all nodes and management file through API.
+
+- NODE
+  Node server is for storage file and serving the static file for public.
 
 > [Back to top](#table-of-contents)
 
