@@ -103,7 +103,7 @@ Example for Node 2:
 We include the `postman.json` file in this source for an example how to use API. Just import it to your postman application and then you can learn from it.
 
 **Note :**
-- Upload and Delete must be using API from master server. API for node server is for development only.
+- Upload and Delete must be using API from master server because API for node server is for development only.
 
 ## Limitation
 This cluster-static-server project was design for flexible to use or to fork. Also I want to keep this project always minimalis, so there is bit limitations in this project :
