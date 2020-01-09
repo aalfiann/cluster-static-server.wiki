@@ -5,6 +5,7 @@ Welcome to the `cluster-static-server` wiki!
 ## Table Of Contents
 - [Get Started](#get-started)
 - [Example Case](#example-case)
+- [Example API](#example-api)
 - [Limitation](#limitation)
 
 ## Get Started
@@ -97,6 +98,12 @@ Example for Node 2:
 ```
 
 > [Back to top](#table-of-contents)
+
+## Example API
+We include the `postman.json` file in this source for an example how to use API. Just import it to your postman application and then you can learn from it.
+
+**Note :**
+- Upload and Delete must be using API from master server. API for node server is for development only.
 
 ## Limitation
 This cluster-static-server project was design for flexible to use or to fork. Also I want to keep this project always minimalis, so there is bit limitations in this project :
