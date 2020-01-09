@@ -15,6 +15,7 @@ Because static server is for public use, so you have to set domain name for Mast
 ```
 
 ## Configuration Master
+See example configuration based case above.
 ```javascript
 // all this config is required
 const config_master = {
