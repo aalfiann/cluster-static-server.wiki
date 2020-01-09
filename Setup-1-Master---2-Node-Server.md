@@ -13,3 +13,12 @@ Because static server is for public use, so you have to set domain name for Mast
 10.0.0.12 >> no need to have a domain
 10.0.0.13 >> no need to have a domain
 ```
+
+## Setup Master
+In this tutorial, I assume that you are already install NodeJS + Git.
+
+1. Login to your SSH
+2. Clone or Download cluster-static-server
+```bash
+$ clone 
+```
