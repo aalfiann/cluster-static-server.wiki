@@ -5,6 +5,7 @@ Welcome to the `cluster-static-server` wiki!
 - [How This Work](#how-this-work)
 - [Example Case](#example-case)
 - [Example API](#example-api)
+- [Troubleshoot](#troubleshoot)
 - [Limitation](#limitation)
 
 ## Get Started
@@ -124,6 +125,17 @@ We include the `postman.json` file in this source for an example how to use API.
 
 **Note :**
 - Upload and Delete must be using API from master server because API for node server is for development only.
+
+> [Back to top](#table-of-contents)
+
+## Troubleshoot
+- Can't pass request header in NGINX
+If you can't pass the request header in NGINX, you need to add this line below in your nginx.conf
+```
+underscores_in_headers on;
+```
+
+> [Back to top](#table-of-contents)
 
 ## Limitation
 This cluster-static-server project was design for flexible to use or to fork. Also I want to keep this project always minimalis, so there is bit limitations in this project :
