@@ -131,7 +131,7 @@ We include the `postman.json` file in this source for an example how to use API.
 ## Troubleshoot
 - **Can't send request to node server**  
   1. Before you add your node server upstream into `config-master.js` in master server, make sure you have already test `http://YOUR_IP_NODE:PORT/status` is accessed for public.
-  2. Prefer to use IP address for all node server, because using domain sometimes slower caused by DNS resolve time.
+  2. Better to use IP address for all node server, because using domain sometimes slower caused by DNS resolve time.
 
 - **Can't pass request header in NGINX**  
 If you can't pass the request header in NGINX, you need to add this line below in your nginx.conf
