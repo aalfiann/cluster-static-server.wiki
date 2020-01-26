@@ -25,6 +25,8 @@ Welcome to the `cluster-static-server` wiki!
 > [Back to top](#table-of-contents)
 
 ## How This Work
+This cluster static server is working under HTTP for communicate with all nodes server.
+
 - **MASTER**  
   Master server is for proxy to all nodes and management file through API.
 
