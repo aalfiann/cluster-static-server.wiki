@@ -129,8 +129,8 @@ We include the `postman.json` file in this source for an example how to use API.
 > [Back to top](#table-of-contents)
 
 ## Troubleshoot
-- Can't send request in same server  
-As default of any web server is can not send request to same server, so you need to configure more deep to your network configuration. The very easy solution is these master and node server should be on different IP address or just make them separated on different machine server.
+- Can't send request to node server  
+Before you add your node server upstream into `config-master.js` in master server, make sure you have already test `http://YOUR_IP_NODE:PORT/status` is accessed for public. 
 
 - Can't pass request header in NGINX  
 If you can't pass the request header in NGINX, you need to add this line below in your nginx.conf
