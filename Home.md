@@ -7,6 +7,7 @@ Welcome to the `cluster-static-server` wiki!
 - [Example API](#example-api)
 - [Troubleshoot](#troubleshoot)
 - [Limitation](#limitation)
+- [Support](#need-support)
 
 ## Get Started
 1. Clone or Download this repo.
@@ -149,5 +150,21 @@ This cluster-static-server project was design for flexible to use or to fork. Al
   I did not implement any complex authentication in this project because I want you to be more flexible to choose any kind of authentication method for your business application. Actualy for simple authentication by header is already implemented in this project. Just improve it by yourself so it can be suitable to your business application.
 - **No Update File**  
   Naturaly a static server will serve "as it" file to your browser with long cache expiring time. So update file feature could be useless for static server. But you can create your own application to manage your file with this cluster-static-server API.
+
+> [Back to top](#table-of-contents)
+
+## Need Support ?
+This project is ready for **Production**, I've use this `cluster-static-server` in big cloud microservices infrastructure with kubernetes.  
+
+I'm as the author of this project will help you for:
+1. Adding secure authentication with **Basic Auth**, **Session** or **JWT**?
+2. Configure Reverse Proxy with **NGINX**?
+3. Solving your server problem?
+
+**Just buy me coffee**  
+**Bitcoin Wallet**: 1MtPkZmYEBtQz3odhubB1XpJXyHpV15dYj  
+![](https://i.imgur.com/U6nKW0H.jpg)
+
+Then let me know via Whatsapp : +6283806075400
 
 > [Back to top](#table-of-contents)
