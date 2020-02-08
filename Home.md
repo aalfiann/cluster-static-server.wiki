@@ -16,8 +16,8 @@ Welcome to the `cluster-static-server` wiki!
 5. Done
 
 ### How to run the server
-- To start master server `$ npm run master`.
-- To start node server `$ npm run node`.
+- To start master server `$ npm run master` or `$ node server-master.js`.
+- To start node server `$ npm run node` or `$ node server-node.js`.
 
 **Note :**
 - You are able to start master and node server in same machine server with different port. But, actualy Master and Node server should be on different machine server so you will get the best performance.
