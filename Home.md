@@ -7,7 +7,7 @@ Welcome to the `cluster-static-server` wiki!
 - [Example API](#example-api)
 - [Troubleshoot](#troubleshoot)
 - [Limitation](#limitation)
-- [Support](#need-support)
+- [Need Support](#need-support-)
 
 ## Get Started
 1. Clone or Download this repo.
